@@ -55,48 +55,6 @@ I build applications, explore new technologies and turn ideas into functional pr
 
 ---
 
-## 🌟 Featured Projects | Основные проекты
-
-### 🍊 Citrus
-**Desktop Application Launcher**
-
-A desktop launcher designed to organize applications and provide quick access to frequently used software.
-
-Десктопный лаунчер для организации программ, быстрого доступа к приложениям и управления избранным.
-
-`Tauri` `React` `TypeScript` `Rust`
-
-### 🏎️ POLE
-**Formula 1 Statistics Platform**
-
-A Formula 1 statistics application featuring driver profiles, constructor standings, race information and Telegram integration.
-
-Приложение со статистикой Формулы-1: профили пилотов, результаты конструкторов, информация о гонках и интеграция с Telegram.
-
-`React` `JavaScript` `REST API` `Telegram Bot`
-
-[View Repository](https://github.com/anarbot66/POLE)
-
-### 🎵 Music Player
-**Minimalist Desktop Music Player**
-
-A desktop music player focused on simplicity, local music libraries, playlists and convenient playback controls.
-
-Минималистичный музыкальный проигрыватель с локальной медиатекой, плейлистами и удобным управлением воспроизведением.
-
-`Tauri` `React` `TypeScript`
-
-### 🛍️ Impact
-**Store Management Application**
-
-A WPF application for managing products, categories, prices, inventory and shopping cart operations.
-
-WPF-приложение для управления товарами, категориями, ценами, остатками и корзиной покупок.
-
-`C#` `WPF` `SQL Server` `.NET`
-
----
-
 ## 📊 GitHub Statistics | Статистика GitHub
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=anarbot66&theme=tokyonight&hide_border=true)
